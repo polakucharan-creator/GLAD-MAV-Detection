@@ -1,0 +1,50 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model weights and TensorRT engines
+*.engine
+*.pt
+*.pth
+*.onnx
+
+# Video and image datasets
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+
+# Dataset directories
+datasets/
+data/
+MAV_Split/
+videos/
+annotations/
+
+# Generated outputs
+runs/
+outputs/
+Evaluated_Videos/
+results/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.venv/
+venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+colab_connection.ipynb
